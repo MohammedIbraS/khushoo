@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushoo — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 24px;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 4px; }
+    h2 { font-size: 1.1rem; margin-top: 36px; color: #008080; }
+    p, li { font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    .updated { color: #888; font-size: 0.85rem; margin-bottom: 32px; }
+    a { color: #008080; }
+  </style>
+</head>
+<body>
+  <h1>Khushoo — Privacy Policy</h1>
+  <p class="updated">Last updated: March 2026</p>
+
+  <p>
+    Khushoo ("the app") is a prayer companion app that automatically silences
+    your phone when you enter a mosque and delivers Adhan and Iqama
+    notifications at prayer times. This policy explains what data the app
+    accesses and how it is used.
+  </p>
+
+  <h2>Location Data</h2>
+  <p>
+    The app requests access to your device's precise location, including
+    background location, solely to detect when you enter or leave a mosque.
+    This detection happens entirely <strong>on your device</strong> — your
+    location is never transmitted to any server or third party.
+  </p>
+  <p>
+    Location data is used only to:
+  </p>
+  <ul>
+    <li>Detect proximity to mosques and automatically enable Do Not Disturb mode.</li>
+    <li>Calculate accurate prayer times for your current position.</li>
+    <li>Fetch mosque location data from OpenStreetMap (only your approximate
+        area is queried; no personal identifier is included in this request).</li>
+  </ul>
+
+  <h2>Data Storage</h2>
+  <p>
+    All data — mosque locations, prayer time calculations, and app settings —
+    is stored locally on your device using an on-device database. Nothing is
+    uploaded to external servers.
+  </p>
+
+  <h2>Notifications</h2>
+  <p>
+    The app schedules local notifications for Adhan and Iqama times. These are
+    generated entirely on-device and do not involve any push-notification
+    service or remote server.
+  </p>
+
+  <h2>Third-Party Services</h2>
+  <p>
+    The app queries the <a href="https://overpass-api.de" target="_blank">
+    Overpass API</a> (part of the OpenStreetMap project) to fetch mosque
+    locations near you. The query includes a geographic bounding box around
+    your approximate area but does not include any personal identifier. Please
+    refer to the <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy"
+    target="_blank">OpenStreetMap Privacy Policy</a> for details on how they
+    handle API requests.
+  </p>
+
+  <h2>Permissions Explained</h2>
+  <ul>
+    <li><strong>Location (foreground &amp; background):</strong> To detect mosque entry/exit and calculate prayer times.</li>
+    <li><strong>Do Not Disturb access:</strong> To silence your phone automatically inside a mosque.</li>
+    <li><strong>Notifications:</strong> To deliver Adhan and Iqama reminders.</li>
+    <li><strong>Receive Boot Completed:</strong> To restart the background service after the device reboots, so monitoring continues.</li>
+    <li><strong>Battery optimisation exclusion:</strong> To keep the background service running reliably.</li>
+  </ul>
+
+  <h2>Children's Privacy</h2>
+  <p>
+    The app does not knowingly collect any data from children under the age of 13.
+  </p>
+
+  <h2>Changes to This Policy</h2>
+  <p>
+    If this policy changes, the updated version will be posted at this URL with
+    a revised "Last updated" date.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    If you have any questions about this privacy policy, please open an issue
+    on the app's repository or contact the developer directly.
+  </p>
+</body>
+</html>

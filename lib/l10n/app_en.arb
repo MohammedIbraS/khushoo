@@ -1,0 +1,142 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Khushoo",
+  "mosques": "Mosques",
+  "settings": "Settings",
+
+  "insideMosque": "Inside Mosque",
+  "outsideMosque": "Outside Mosque",
+  "tapToRefresh": "Tap to refresh",
+  "silent": "Silent",
+  "nextPrayer": "Next Prayer",
+  "prayerTimes": "Prayer Times",
+  "locationPermissionRequired": "Location permission is required to detect mosques and calculate prayer times.",
+  "grantPermission": "Grant Permission",
+
+  "map": "Map",
+  "list": "List",
+  "addPlace": "Add Place",
+  "refreshMosqueData": "Refresh mosque data",
+  "mosqueDataUpdated": "Mosque data updated from OpenStreetMap",
+  "mosqueDataUpdateFailed": "Could not update — check your internet connection",
+  "noMosquesFound": "No mosques found nearby.\nTry syncing or adding one.",
+  "metersAway": "{distance} m away",
+  "@metersAway": {
+    "placeholders": { "distance": { "type": "int" } }
+  },
+  "kmAway": "{distance} km away",
+  "@kmAway": {
+    "placeholders": { "distance": { "type": "String" } }
+  },
+  "geofenceRadius": "Geofence radius: {radius} m",
+  "@geofenceRadius": {
+    "placeholders": { "radius": { "type": "int" } }
+  },
+  "removeMosque": "Remove mosque?",
+  "removeMosqueConfirm": "Remove \"{name}\" from your list?",
+  "@removeMosqueConfirm": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "remove": "Remove",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "save": "Save",
+
+  "addPrayerPlace": "Add Prayer Place",
+  "editPrayerPlace": "Edit Prayer Place",
+  "tapMapToPlacePin": "Tap the map to place the pin",
+  "mosquePlaceName": "Mosque / Place Name",
+  "pleaseEnterName": "Please enter a name",
+  "savePlace": "Save Place",
+
+  "mosqueDetection": "Mosque Detection",
+  "autoSilenceInMosques": "Auto-silence in mosques",
+  "autoSilenceDescription": "Silences your phone when inside a mosque geofence",
+  "dndPermission": "Do Not Disturb permission",
+  "dndGranted": "Granted",
+  "dndNotGranted": "Not granted — tap to allow",
+
+  "batteryOptimization": "Battery optimization",
+  "batteryOptimizationDesc": "Exclude from battery saver for reliable background detection",
+  "batteryGranted": "Excluded from battery saver",
+  "batteryNotGranted": "Tap to exclude from battery saver",
+
+  "prayerNotifications": "Prayer Notifications",
+  "adhanNotification": "Adhan notification",
+  "iqamaNotification": "Iqama notification",
+  "iqamaOffset": "Iqama offset: {minutes} min",
+  "@iqamaOffset": {
+    "placeholders": { "minutes": { "type": "int" } }
+  },
+
+  "adhanSound": "Adhan sound on notification",
+  "adhanSoundDesc": "Play adhan audio when prayer time notification fires",
+
+  "calculationMethod": "Calculation Method",
+  "calcMethodUmmAlQura": "Umm Al-Qura (Saudi Arabia)",
+  "calcMethodKarachi": "Karachi (South Asia)",
+  "calcMethodIsna": "ISNA (North America)",
+  "calcMethodEgyptian": "Egyptian",
+  "calcMethodMwl": "Muslim World League",
+  "calcMethodKuwait": "Kuwait",
+
+  "language": "Language",
+  "themeMode": "Theme",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "appearance": "Appearance",
+
+  "qibla": "Qibla",
+  "qiblaDirection": "Direction to Mecca",
+  "qiblaCompassHint": "Point the top of your phone toward the needle",
+  "qiblaCompassError": "Compass not available on this device",
+  "qiblaDegrees": "{degrees}°",
+  "@qiblaDegrees": {
+    "placeholders": { "degrees": { "type": "String" } }
+  },
+
+  "notifAdhanTitle": "{arabic}  •  {prayer}",
+  "@notifAdhanTitle": {
+    "placeholders": {
+      "arabic": { "type": "String" },
+      "prayer": { "type": "String" }
+    }
+  },
+  "notifAdhanBody": "It is time for {prayer} prayer.",
+  "@notifAdhanBody": {
+    "placeholders": { "prayer": { "type": "String" } }
+  },
+  "notifIqamaTitle": "Iqama — {prayer}",
+  "@notifIqamaTitle": {
+    "placeholders": { "prayer": { "type": "String" } }
+  },
+  "notifIqamaBody": "Prayer is starting now.",
+  "notifMosqueEnteredTitle": "You're in a mosque",
+  "notifMosqueEnteredBody": "Please silence your phone — you are inside {mosque}.",
+  "@notifMosqueEnteredBody": {
+    "placeholders": { "mosque": { "type": "String" } }
+  },
+  "notifMosqueExitedTitle": "Left mosque",
+  "notifMosqueExitedBody": "Ringer restored.",
+
+  "onboardingWelcomeTitle": "Mosque Silence",
+  "onboardingWelcomeDesc": "Auto-silence your phone in mosques and never miss a prayer time.",
+  "onboardingLocationTitle": "Location Access",
+  "onboardingLocationDesc": "We need your location to detect nearby mosques and calculate accurate prayer times.",
+  "onboardingNotifTitle": "Prayer Notifications",
+  "onboardingNotifDesc": "Get notified for Adhan and Iqama times without opening the app.",
+  "onboardingDndTitle": "Auto-Silence",
+  "onboardingDndDesc": "Allow Do Not Disturb control so we can silence your phone automatically when you enter a mosque.",
+  "onboardingBatteryTitle": "Background Service",
+  "onboardingBatteryDesc": "Exclude this app from battery optimization to keep mosque detection running reliably.",
+  "onboardingDoneTitle": "All Set!",
+  "onboardingDoneDesc": "Your phone will be silenced automatically in mosques. Prayer times will be delivered on time, every day.",
+  "grantAccess": "Grant Access",
+  "allowNotifications": "Allow Notifications",
+  "enableDnd": "Enable DND Access",
+  "excludeBattery": "Exclude from Battery Saver",
+  "getStarted": "Get Started",
+  "skip": "Skip",
+  "next": "Next"
+}

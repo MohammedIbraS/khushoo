@@ -1,0 +1,142 @@
+{
+  "@@locale": "ar",
+
+  "appTitle": "خشوع",
+  "mosques": "المساجد",
+  "settings": "الإعدادات",
+
+  "insideMosque": "داخل المسجد",
+  "outsideMosque": "خارج المسجد",
+  "tapToRefresh": "اضغط للتحديث",
+  "silent": "صامت",
+  "nextPrayer": "الصلاة القادمة",
+  "prayerTimes": "مواقيت الصلاة",
+  "locationPermissionRequired": "مطلوب إذن الموقع للكشف عن المساجد وحساب أوقات الصلاة.",
+  "grantPermission": "منح الإذن",
+
+  "map": "الخريطة",
+  "list": "القائمة",
+  "addPlace": "إضافة مكان",
+  "refreshMosqueData": "تحديث بيانات المساجد",
+  "mosqueDataUpdated": "تم تحديث بيانات المساجد من OpenStreetMap",
+  "mosqueDataUpdateFailed": "تعذّر التحديث — تحقق من اتصالك بالإنترنت",
+  "noMosquesFound": "لا توجد مساجد قريبة.\nجرّب المزامنة أو أضف مسجداً.",
+  "metersAway": "على بُعد {distance} م",
+  "@metersAway": {
+    "placeholders": { "distance": { "type": "int" } }
+  },
+  "kmAway": "على بُعد {distance} كم",
+  "@kmAway": {
+    "placeholders": { "distance": { "type": "String" } }
+  },
+  "geofenceRadius": "نطاق الكشف: {radius} م",
+  "@geofenceRadius": {
+    "placeholders": { "radius": { "type": "int" } }
+  },
+  "removeMosque": "حذف المسجد؟",
+  "removeMosqueConfirm": "هل تريد حذف \"{name}\" من القائمة؟",
+  "@removeMosqueConfirm": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "remove": "حذف",
+  "cancel": "إلغاء",
+  "edit": "تعديل",
+  "save": "حفظ",
+
+  "addPrayerPlace": "إضافة مكان للصلاة",
+  "editPrayerPlace": "تعديل مكان الصلاة",
+  "tapMapToPlacePin": "اضغط على الخريطة لتحديد الموقع",
+  "mosquePlaceName": "اسم المسجد / المكان",
+  "pleaseEnterName": "يرجى إدخال اسم",
+  "savePlace": "حفظ المكان",
+
+  "mosqueDetection": "كشف المسجد",
+  "autoSilenceInMosques": "الصمت التلقائي في المساجد",
+  "autoSilenceDescription": "يُصمّت هاتفك تلقائياً عند دخول المسجد",
+  "dndPermission": "إذن عدم الإزعاج",
+  "dndGranted": "ممنوح",
+  "dndNotGranted": "غير ممنوح — اضغط للسماح",
+
+  "batteryOptimization": "تحسين البطارية",
+  "batteryOptimizationDesc": "استثناء التطبيق من موفر البطارية لضمان عمل الكشف في الخلفية",
+  "batteryGranted": "مستثنى من موفر البطارية",
+  "batteryNotGranted": "اضغط للاستثناء من موفر البطارية",
+
+  "prayerNotifications": "إشعارات الصلاة",
+  "adhanNotification": "إشعار الأذان",
+  "iqamaNotification": "إشعار الإقامة",
+  "iqamaOffset": "وقت الإقامة: {minutes} دقيقة",
+  "@iqamaOffset": {
+    "placeholders": { "minutes": { "type": "int" } }
+  },
+
+  "adhanSound": "صوت الأذان في الإشعار",
+  "adhanSoundDesc": "تشغيل صوت الأذان عند إشعار وقت الصلاة",
+
+  "calculationMethod": "طريقة الحساب",
+  "calcMethodUmmAlQura": "أم القرى (المملكة العربية السعودية)",
+  "calcMethodKarachi": "كراتشي (جنوب آسيا)",
+  "calcMethodIsna": "ISNA (أمريكا الشمالية)",
+  "calcMethodEgyptian": "مصر",
+  "calcMethodMwl": "رابطة العالم الإسلامي",
+  "calcMethodKuwait": "الكويت",
+
+  "language": "اللغة",
+  "themeMode": "المظهر",
+  "themeDark": "داكن",
+  "themeLight": "فاتح",
+  "appearance": "المظهر والإعدادات",
+
+  "qibla": "القبلة",
+  "qiblaDirection": "اتجاه مكة المكرمة",
+  "qiblaCompassHint": "وجّه الجزء العلوي من هاتفك نحو الإبرة",
+  "qiblaCompassError": "البوصلة غير متوفرة على هذا الجهاز",
+  "qiblaDegrees": "{degrees}°",
+  "@qiblaDegrees": {
+    "placeholders": { "degrees": { "type": "String" } }
+  },
+
+  "notifAdhanTitle": "{arabic}  •  {prayer}",
+  "@notifAdhanTitle": {
+    "placeholders": {
+      "arabic": { "type": "String" },
+      "prayer": { "type": "String" }
+    }
+  },
+  "notifAdhanBody": "حان وقت صلاة {prayer}.",
+  "@notifAdhanBody": {
+    "placeholders": { "prayer": { "type": "String" } }
+  },
+  "notifIqamaTitle": "الإقامة — {prayer}",
+  "@notifIqamaTitle": {
+    "placeholders": { "prayer": { "type": "String" } }
+  },
+  "notifIqamaBody": "الصلاة تبدأ الآن.",
+  "notifMosqueEnteredTitle": "أنت داخل مسجد",
+  "notifMosqueEnteredBody": "يرجى تصميت هاتفك — أنت داخل {mosque}.",
+  "@notifMosqueEnteredBody": {
+    "placeholders": { "mosque": { "type": "String" } }
+  },
+  "notifMosqueExitedTitle": "خرجت من المسجد",
+  "notifMosqueExitedBody": "تم استعادة نغمة الرنين.",
+
+  "onboardingWelcomeTitle": "صامت المسجد",
+  "onboardingWelcomeDesc": "يُصمّت هاتفك تلقائياً في المساجد ولا يفوتك وقت صلاة.",
+  "onboardingLocationTitle": "الوصول إلى الموقع",
+  "onboardingLocationDesc": "نحتاج إلى موقعك للكشف عن المساجد القريبة وحساب أوقات الصلاة بدقة.",
+  "onboardingNotifTitle": "إشعارات الصلاة",
+  "onboardingNotifDesc": "استقبل إشعارات الأذان والإقامة دون فتح التطبيق.",
+  "onboardingDndTitle": "الصمت التلقائي",
+  "onboardingDndDesc": "اسمح بالتحكم في وضع عدم الإزعاج لتصميت هاتفك تلقائياً عند دخول المسجد.",
+  "onboardingBatteryTitle": "خدمة الخلفية",
+  "onboardingBatteryDesc": "استثنِ التطبيق من تحسين البطارية لضمان استمرار كشف المساجد بشكل موثوق.",
+  "onboardingDoneTitle": "جاهز!",
+  "onboardingDoneDesc": "سيُصمَّت هاتفك تلقائياً في المساجد، وستصلك أوقات الصلاة في وقتها كل يوم.",
+  "grantAccess": "منح الإذن",
+  "allowNotifications": "السماح بالإشعارات",
+  "enableDnd": "تفعيل عدم الإزعاج",
+  "excludeBattery": "استثناء من موفر البطارية",
+  "getStarted": "ابدأ",
+  "skip": "تخطّى",
+  "next": "التالي"
+}

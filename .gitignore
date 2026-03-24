@@ -1,0 +1,39 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.g.dart
+pubspec.lock
+
+# Generated localization files
+lib/gen_l10n/
+
+# Android build artifacts
+android/.gradle/
+android/app/.cxx/
+android/app/build/
+android/local.properties
+
+# Android signing — NEVER commit these
+android/key.properties
+upload-keystore.jks
+*.jks
+*.keystore
+
+# iOS build artifacts
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/.symlinks/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
